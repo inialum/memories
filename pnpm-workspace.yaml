@@ -4,6 +4,7 @@ packages:
 allowBuilds:
   '@swc/core': true
   esbuild: true
+  sharp: false
 
 catalog:
   "@tailwindcss/vite": ^4.2.2
