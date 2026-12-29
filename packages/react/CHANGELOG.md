@@ -1,5 +1,11 @@
 # @inialum/memories-react
 
+## 1.0.3
+
+### Patch Changes
+
+- [#188](https://github.com/inialum/memories/pull/188) [`ac11565`](https://github.com/inialum/memories/commit/ac115656f49ef8c8a456953f176caa736c5f1287) Thanks [@ryoheinan](https://github.com/ryoheinan)! - Rebuild the React components with vite-plugin-svgr 5 and TypeScript 6.
+
 ## 1.0.2
 
 ### Patch Changes
