@@ -18,7 +18,7 @@
 		"memories-react": "pnpm --filter \"./packages/react\""
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.4.10",
+		"@biomejs/biome": "2.6.12",
 		"@changesets/changelog-github": "^0.5.1",
 		"@changesets/cli": "^2.29.7",
 		"@types/node": "^25.5.0",
